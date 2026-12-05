@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Live Product Search</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 60px auto;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        #empty {
+            color: red;
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Product Search</h1>
+
+    
+    <input
+        type="text"
+        id="search"
+        placeholder="Search products..."
+    >
+
+    
+    <ul id="results"></ul>
+
+
+    <p id="empty">No products found!</p>
+
+
+    <script>
+
+        const products = [
+            "Wireless Mouse",
+            "Mechanical Keyboard",
+            "USB-C Hub",
+            "Laptop Stand",
+            "Headphones",
+            "Webcam HD",
+            "Portable SSD",
+            "Phone Charger",
+            "Bluetooth Speaker",
+            "Monitor Light Bar"
+        ];
+
+
+        const searchInput = document.getElementById("search");
+        const resultsList = document.getElementById("results");
+        const emptyMsg = document.getElementById("empty");
+
+
+        function renderList(items) {
+
+            resultsList.innerHTML = "";
+
+            items.forEach(function(name) {
+
+                const li = document.createElement("li");
+
+               
+                li.textContent = name;
+                resultsList.appendChild(li);
+
+            });
+
+
+            if (items.length === 0) {
+                emptyMsg.style.display = "block";
+            } else {
+                emptyMsg.style.display = "none";
+            }
+
+        }
+
+        searchInput.addEventListener("input", function() {
+
+           
+            const term = searchInput.value.toLowerCase().trim();
+
+            const matches = products.filter(function(name) {
+
+                return name.toLowerCase().includes(term);
+
+            });
+
+
+            
+            renderList(matches);
+
+        });
+
+        renderList(products);
+
+    </script>
+
+</body>
+
+</html>
