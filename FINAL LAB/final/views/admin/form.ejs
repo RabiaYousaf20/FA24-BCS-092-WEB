@@ -1,0 +1,37 @@
+<%- include('../partials/header') %>
+
+  <main class="product-page">
+    <%- include('../partials/admin-bar') %>
+    <%- include('../partials/messages') %>
+    <h1 class="product-title">Product form</h1>
+
+    <% if (errors.length) { %>
+      <div class="alert alert-danger">
+        <% errors.forEach(function (message) { %><div><%= message %></div><% }) %>
+      </div>
+    <% } %>
+
+    <form method="post" action="<%= action %>" style="max-width:520px">
+      <label class="form-label" for="name">Name</label>
+      <input class="form-control mb-3" id="name" name="name" value="<%= values.name %>">
+      <label class="form-label" for="price">Price</label>
+      <input class="form-control mb-3" id="price" name="price" value="<%= values.price %>">
+      <label class="form-label" for="category">Category</label>
+      <select class="form-select mb-3" id="category" name="category">
+        <option value="">Choose a category</option>
+        <% categories.forEach(function (c) { %>
+          <option value="<%= c %>" <%= values.category === c ? "selected" : "" %>><%= c %></option>
+        <% }) %>
+      </select>
+      <label class="form-label" for="stock">Stock</label>
+      <input class="form-control mb-3" id="stock" name="stock" value="<%= values.stock %>">
+      <label class="form-label" for="image">Image path (example: /assets/seat.png)</label>
+      <input class="form-control mb-3" id="image" name="image" value="<%= values.image %>">
+      <label class="form-label" for="description">Description</label>
+      <textarea class="form-control mb-3" id="description" name="description" rows="3"><%= values.description %></textarea>
+      <button class="btn btn-lg product-cart-btn w-100" type="submit">Save</button>
+      <a class="d-block mt-3" href="/admin/products">Cancel</a>
+    </form>
+  </main>
+
+  <%- include('../partials/footer') %>

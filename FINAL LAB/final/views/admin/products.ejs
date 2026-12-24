@@ -1,0 +1,31 @@
+<%- include('../partials/header') %>
+
+  <main class="product-page">
+    <%- include('../partials/admin-bar') %>
+    <%- include('../partials/messages') %>
+    <h1 class="product-title">Admin products</h1>
+    <a class="btn btn-dark mb-3" href="/admin/products/new">Add new product</a>
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead><tr><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Actions</th></tr></thead>
+        <tbody>
+          <% products.forEach(function (p) { %>
+            <tr>
+              <td><%= p.name %></td>
+              <td><%= p.category %></td>
+              <td>$<%= p.price.toFixed(2) %></td>
+              <td><%= p.stock %></td>
+              <td class="d-flex gap-2">
+                <a class="btn btn-sm btn-outline-primary" href="/admin/products/<%= p.id %>/edit">Edit</a>
+                <form method="post" action="/admin/products/<%= p.id %>/delete">
+                  <button class="btn btn-sm btn-outline-danger" type="submit">Delete</button>
+                </form>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <%- include('../partials/footer') %>

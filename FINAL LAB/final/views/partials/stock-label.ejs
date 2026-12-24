@@ -1,0 +1,5 @@
+<% if (product.stock === 0) { %>
+  <span class="badge bg-danger">Out of stock</span>
+<% } else if (product.stock < lowStock) { %>
+  <span class="badge bg-warning text-dark">Low stock</span>
+<% } %>

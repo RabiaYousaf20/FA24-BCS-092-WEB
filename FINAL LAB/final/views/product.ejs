@@ -26,6 +26,7 @@
             <span class="product-stock"><i class="bi bi-x-circle-fill text-danger"></i> Out of stock</span>
           <% } %>
         </div>
+        <%- include('partials/stock-label', { product: product }) %>
         <p class="product-price">
           <span class="product-price-current">$<%= product.price.toFixed(2) %></span>
         </p>

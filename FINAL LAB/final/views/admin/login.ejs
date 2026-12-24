@@ -1,0 +1,15 @@
+<%- include('../partials/header') %>
+
+  <main class="product-page">
+    <%- include('../partials/admin-bar') %>
+    <%- include('../partials/messages') %>
+    <h1 class="product-title">Admin login</h1>
+    <% if (message) { %><div class="alert alert-danger"><%= message %></div><% } %>
+    <form method="post" action="/admin/login" style="max-width:420px">
+      <label class="form-label" for="password">Password</label>
+      <input class="form-control mb-3" type="password" id="password" name="password">
+      <button class="btn btn-lg product-cart-btn w-100" type="submit">Log in</button>
+    </form>
+  </main>
+
+  <%- include('../partials/footer') %>
