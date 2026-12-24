@@ -1,0 +1,97 @@
+<%- include('partials/header') %>
+
+  <main class="product-page">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="/">Home</a></li>
+        <li class="breadcrumb-item"><a href="/#deals">Deals</a></li>
+        <li class="breadcrumb-item active" aria-current="page"><%= product.category %></li>
+      </ol>
+    </nav>
+    <a class="product-back-link" href="/#deals"><i class="bi bi-arrow-left"></i> Back to deals</a>
+
+    <section class="row g-4 g-lg-5 align-items-start" aria-labelledby="product-heading">
+      <div class="col-12 col-lg-6">
+        <div class="product-image-box">
+          <img id="product-img" src="<%= product.image %>" alt="<%= product.name %>" />
+        </div>
+      </div>
+      <div class="col-12 col-lg-6">
+        <p id="product-category" class="text-secondary mb-2">Category: <%= product.category %></p>
+        <h1 class="product-title" id="product-heading"><%= product.name %></h1>
+        <div class="product-condition">
+          <% if (product.stock > 0) { %>
+            <span class="product-stock"><i class="bi bi-check-circle-fill text-success"></i> In stock</span>
+          <% } else { %>
+            <span class="product-stock"><i class="bi bi-x-circle-fill text-danger"></i> Out of stock</span>
+          <% } %>
+        </div>
+        <p class="product-price">
+          <span class="product-price-current">$<%= product.price.toFixed(2) %></span>
+        </p>
+        <div class="product-quantity">
+          <label for="quantity" class="form-label fw-semibold">Quantity</label><br />
+          <input class="product-quantity-input" id="quantity" name="quantity" type="number" min="1" max="10" value="1" />
+        </div>
+        <div class="product-buttons d-grid gap-3">
+          <button class="btn btn-lg product-cart-btn" type="button"><i class="bi bi-cart3 me-2"></i>Add to Cart</button>
+          <button class="btn btn-lg product-watch-btn" type="button"><i class="bi bi-heart me-2"></i>Add to Watchlist</button>
+        </div>
+        <ul class="product-info-list list-unstyled">
+          <li><i class="bi bi-truck"></i><span><strong>Free shipping</strong><br />Estimated delivery in 3–5 business days.</span></li>
+          <li><i class="bi bi-arrow-repeat"></i><span><strong>30-day returns</strong><br />Return the item within 30 days of delivery.</span></li>
+          <li><i class="bi bi-shield-check"></i><span><strong>Secure purchase</strong><br />Shop with confidence and buyer protection.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="product-details" aria-labelledby="description-heading">
+      <h2 class="product-section-title" id="description-heading">Product description</h2>
+      <p class="product-description" id="product-description"><%= product.description %></p>
+      <% if (product.category === 'Car Accessories' && product.name.includes('Floor Mats')) { %>
+      <div id="extra-details">
+      <h3 class="h5 fw-bold mt-4 mb-3">Key features</h3>
+      <ul class="product-features">
+        <li>Universal design that can be trimmed for a better fit.</li>
+        <li>Water-resistant, durable material for everyday protection.</li>
+        <li>Textured surface helps keep shoes from slipping.</li>
+        <li>Easy to remove, wash and reinstall.</li>
+      </ul>
+      <h3 class="h5 fw-bold mt-4 mb-3">Item specifics</h3>
+      <dl class="product-specs row">
+        <dt class="col-5 col-md-3">Brand</dt><dd class="col-7 col-md-9">Generic</dd>
+        <dt class="col-5 col-md-3">Type</dt><dd class="col-7 col-md-9">All-weather floor mat set</dd>
+        <dt class="col-5 col-md-3">Material</dt><dd class="col-7 col-md-9">Flexible rubber-like polymer</dd>
+        <dt class="col-5 col-md-3">Colour</dt><dd class="col-7 col-md-9">Black</dd>
+        <dt class="col-5 col-md-3">Fitment</dt><dd class="col-7 col-md-9">Universal / trimmable</dd>
+        <dt class="col-5 col-md-3">Condition</dt><dd class="col-7 col-md-9">New</dd>
+      </dl>
+      </div>
+      <% } %>
+    </section>
+
+    <section class="product-related" aria-labelledby="related-heading">
+      <h2 class="product-section-title" id="related-heading">More deals</h2>
+      <p class="text-secondary mb-4">Explore more picks you may like.</p>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4">
+        <div class="col"><div class="deal-card">
+          <div class="deal-image"><a href="/#deals"><img src="/assets/a/p1.webp" alt="Wireless soundbar" /></a><button class="deal-heart" type="button" aria-label="Add soundbar to watchlist"><i class="bi bi-heart"></i></button></div>
+          <h3 class="deal-name"><a href="/#deals">Bose Solo Soundbar 2 Home Theater</a></h3><p class="deal-price"><span class="deal-current">$94.00</span><span class="deal-old">$199.00</span></p><a class="btn btn-dark rounded-pill deal-cart-btn" href="/#deals">View deal</a>
+        </div></div>
+        <div class="col"><div class="deal-card">
+          <div class="deal-image"><a href="/#deals"><img src="/assets/a/p2.webp" alt="Featured electronics deal" /></a><button class="deal-heart" type="button" aria-label="Add item to watchlist"><i class="bi bi-heart"></i></button></div>
+          <h3 class="deal-name"><a href="/#deals">Everyday tech accessory</a></h3><p class="deal-price"><span class="deal-current">$24.99</span></p><a class="btn btn-dark rounded-pill deal-cart-btn" href="/#deals">View deal</a>
+        </div></div>
+        <div class="col"><div class="deal-card">
+          <div class="deal-image"><a href="/#deals"><img src="/assets/a/p3.webp" alt="Home and lifestyle deal" /></a><button class="deal-heart" type="button" aria-label="Add item to watchlist"><i class="bi bi-heart"></i></button></div>
+          <h3 class="deal-name"><a href="/#deals">Home and lifestyle pick</a></h3><p class="deal-price"><span class="deal-current">$18.50</span><span class="deal-old">$29.99</span></p><a class="btn btn-dark rounded-pill deal-cart-btn" href="/#deals">View deal</a>
+        </div></div>
+        <div class="col"><div class="deal-card">
+          <div class="deal-image"><a href="/#deals"><img src="/assets/a/p4.webp" alt="Popular shopping deal" /></a><button class="deal-heart" type="button" aria-label="Add item to watchlist"><i class="bi bi-heart"></i></button></div>
+          <h3 class="deal-name"><a href="/#deals">Popular pick at a great price</a></h3><p class="deal-price"><span class="deal-current">$32.00</span></p><a class="btn btn-dark rounded-pill deal-cart-btn" href="/#deals">View deal</a>
+        </div></div>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>

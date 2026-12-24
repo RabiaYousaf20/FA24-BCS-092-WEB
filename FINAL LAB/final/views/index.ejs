@@ -1,0 +1,264 @@
+<%- include('partials/header') %>
+
+  <!-- ===============================
+       4. IMAGE SLIDER (carousel)
+       Changes slide automatically every 3 seconds
+  ================================ -->
+  <section class="hero-slider">
+    <div id="ebayCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+      <!-- The little dots at the bottom (one per slide) -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#ebayCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#ebayCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#ebayCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#ebayCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+      </div>
+
+      <!-- The slides -->
+      <div class="carousel-inner">
+
+        <!-- Slide 1 (the one with class "active" is shown first) -->
+        <div class="carousel-item active">
+          <div class="slide">
+            <img src="/assets/img1.webp" class="d-block w-100" alt="Featured shopping deals" />
+            <!-- Dark layer so the white text is easy to read -->
+            <div class="overlay"></div>
+            <!-- Text and button on top of the image -->
+            <div class="slide-content light-text">
+              <h2>Get more with an eBay account</h2>
+              <p>Enjoy exclusive benefits-deals, app-only coupons, and more..</p>
+              <a href="#" class="slide-btn btn-white-pill">Sign in</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="slide">
+            <img src="/assets/img2.webp" class="d-block w-100" alt="Featured shopping deals" />
+            <div class="overlay"></div>
+            <div class="slide-content light-text">
+              <h2>10% off used parts and more</h2>
+              <p>Score savings on select used gear for your ride.</p>
+              <a href="#" class="slide-btn btn-white-pill">Get the coupon</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="slide">
+            <img src="/assets/img3.webp" class="d-block w-100" alt="Featured shopping deals" />
+            <div class="overlay"></div>
+            <div class="slide-content light-text">
+              <h2>10% off used parts and more</h2>
+              <p>Score savings on select used gear for your ride.</p>
+              <a href="#" class="slide-btn btn-white-pill">Get the coupon</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item">
+          <div class="slide">
+            <img src="/assets/img5.webp" class="d-block w-100" alt="Featured shopping deals" />
+            <div class="overlay"></div>
+            <div class="slide-content light-text">
+              <h2>There's a deal for you, too</h2>
+              <p>Don't miss a chance to save on items you've been looking for.</p>
+              <a href="#" class="slide-btn btn-white-pill">Explore now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Left arrow -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#ebayCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <!-- Right arrow -->
+      <button class="carousel-control-next" type="button" data-bs-target="#ebayCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+
+  <!-- ===============================
+       5. "THE FUTURE IN YOUR HANDS" (7 category pictures)
+       Each category = image box + name
+  ================================ -->
+  <section class="future-section">
+    <h2 class="future-title">The future in your hands</h2>
+
+    <div class="future-categories">
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p1.webp" alt="Laptops"></div>
+        <h3>Laptops</h3>
+      </a>
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p2.webp" alt="Computer parts"></div>
+        <h3>Computer parts</h3>
+      </a>
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p3.webp" alt="Smartphones"></div>
+        <h3>Smartphones</h3>
+      </a>
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p4.webp" alt="Enterprise networking"></div>
+        <h3>Enterprise networking</h3>
+      </a>
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p5.webp" alt="Tablets and eBooks"></div>
+        <h3>Tablets and eBooks</h3>
+      </a>
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p6.webp" alt="Storage and blank media"></div>
+        <h3>Storage and blank media</h3>
+      </a>
+
+      <a href="#" class="future-category">
+        <div class="future-image"><img src="/assets/p7.webp" alt="Lenses and filters"></div>
+        <h3>Lenses and filters</h3>
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- ===============================
+       6. "SHOPPING MADE EASY" grey banner
+  ================================ -->
+  <section class="shopping-section">
+    <div class="shopping-banner">
+
+      <div class="shopping-text">
+        <h2>Shopping made easy</h2>
+        <p>Enjoy reliability, secure deliveries and hassle-free returns.</p>
+      </div>
+
+      <a href="#" class="shopping-button">Start now</a>
+    </div>
+  </section>
+
+
+  <!-- ===============================
+       7. "TRENDING ON EBAY" (7 category pictures)
+  ================================ -->
+  <section class="trending-section">
+    <h2 class="trending-title">Trending on eBay</h2>
+
+    <div class="trending-grid">
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/Tech.webp" alt="Tech"></div>
+        <h3>Tech</h3>
+      </a>
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/motors.webp" alt="Motors"></div>
+        <h3>Motors</h3>
+      </a>
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/luxuary.webp" alt="Luxury"></div>
+        <h3>Luxury</h3>
+      </a>
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/collectibles.webp" alt="Collectibles and art"></div>
+        <h3>Collectibles and art</h3>
+      </a>
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/home.webp" alt="Home and garden"></div>
+        <h3>Home and garden</h3>
+      </a>
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/cards.webp" alt="Trading cards"></div>
+        <h3>Trading cards</h3>
+      </a>
+
+      <a href="#" class="trending-card">
+        <div class="trending-image"><img src="/assets/beauty.webp" alt="Health and beauty"></div>
+        <h3>Health and beauty</h3>
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- ===============================
+       8. "GET HELP" BANNER (photo with text on top)
+  ================================ -->
+  <section class="help-banner">
+
+    <!-- Background photo -->
+    <img src="/assets/Banner.webp" class="help-banner-img"
+      alt="Smiling woman talking on the phone in front of a laptop" />
+
+    <!-- Dark layer so the white text stays readable -->
+    <div class="help-banner-overlay"></div>
+
+    <!-- Text on top of the photo -->
+    <div class="help-banner-content">
+      <h2>Get help exactly when you need it</h2>
+      <p>From shipping to returns, find answers to all of your questions.</p>
+      <a href="#" class="help-banner-button">Start here</a>
+    </div>
+  </section>
+
+
+  <!-- ===============================
+       9. TODAY'S DEALS
+       Bootstrap grid: 2 columns on phones, 3 on tablets, 4 on desktop
+       (id="deals" lets the "Deals" links jump to this section)
+  ================================ -->
+  <section class="deals-section" id="deals">
+    <h2 class="deals-title">Today's Deals</h2>
+    <p class="deals-subtitle">All with free shipping</p>
+
+    <% if (products.length === 0) { %>
+      <p class="fs-5">No products available</p>
+    <% } else { %>
+    <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-3 g-md-4" id="deals-grid">
+      <% products.forEach(function (product) { %>
+        <%- include('partials/product-card', { product: product }) %>
+      <% }) %>
+    </div>
+    <% } %>
+  </section>
+
+
+  <!-- ===============================
+       10. CAR ACCESSORIES BANNER (just above the footer)
+  ================================ -->
+  <section class="auto-banner">
+
+    <!-- Text on the left -->
+    <div class="auto-banner-content">
+      <h2>Endless accessories. Epic prices.</h2>
+      <p>Browse millions of upgrades for your ride.</p>
+      <a href="#" class="auto-shop-button">Shop now</a>
+    </div>
+
+    <!-- Three tilted product cards on the right -->
+    <div class="auto-products">
+      <div class="auto-product auto-product-one"><img src="/assets/floor_mat.png" alt="Automotive accessory"></div>
+      <div class="auto-product auto-product-two"><img src="/assets/seat.png" alt="Car floor mats"></div>
+      <div class="auto-product auto-product-three"><img src="/assets/bull_bar.png" alt="Vehicle front accessories"></div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>

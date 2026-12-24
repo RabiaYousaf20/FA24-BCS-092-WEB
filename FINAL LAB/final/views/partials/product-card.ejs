@@ -1,0 +1,8 @@
+<div class="col"><div class="deal-card">
+  <div class="deal-image">
+    <a href="/products/<%= product.id %>"><img src="<%= product.image %>" alt="<%= product.name %>"></a>
+    <button class="deal-heart" type="button" aria-label="Add to watchlist"><i class="bi bi-heart"></i></button>
+  </div>
+  <h3 class="deal-name"><a href="/products/<%= product.id %>"><%= product.name %></a></h3>
+  <p class="deal-price"><span class="deal-current">$<%= product.price.toFixed(2) %></span></p>
+</div></div>
